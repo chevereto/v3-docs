@@ -63,7 +63,17 @@ module.exports = {
             apiKey: '49544d26dbc3a0d69593dac1d83f8ab1',
             indexName: 'chevereto',
             appId: 'DA09ED37YY',
-        }
+        },
+        nav_after: [
+            {
+                text: 'V3',
+                ariaLabel: 'Documentation Versions',
+                items: [
+                    { text: 'V5 docs', link: 'https://v5-docs.chevereto.com' },
+                    { text: 'V4 docs', link: 'https://v4-docs.chevereto.com' },
+                ]
+            }
+        ]
     },
     plugins: [
         [

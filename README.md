@@ -1,5 +1,6 @@
 ---
-home: true
+sidebar: false
+home: false
 heroImage: /logo.svg
 heroText: Chevereto V3 Documentation
 tagline: Image hosting software
@@ -7,15 +8,13 @@ actionText: Get Started →
 actionLink: /get-started/
 ---
 
-# Chevereto V3 Documentation
-
 ::: danger End of life
-Chevereto V3 [ended its servicing](https://blog.chevereto.com/2022/09/05/end-of-support-for-v3/) on 2022-11-30 and is not under maintenance. Users of Chevereto V3 are advised to upgrade now to [Chevereto V4](https://v4-docs.chevereto.com).
+Chevereto V3 reached end of life on [2022-11-30](https://blog.chevereto.com/2022/09/05/end-of-support-for-v3/) and no longer receives updates, bug fixes or security patches. Upgrade to [Chevereto V5](https://v5-docs.chevereto.com) to keep your installation secure and supported.
 :::
 
-Welcome to the Chevereto documentation!
+![Chevereto](/chevereto.svg)
 
-Here you will find all the official guides and instructions for Chevereto V3. You are welcome to contribute improving this documentation.
+[Chevereto](https://chevereto.com) is a robust, self-hosted media-sharing platform that prioritizes flexibility and control. It enables you to build and manage a media-sharing website on your own server, granting you complete autonomy over your hosting environment and policies. With Chevereto, you eliminate the risk of platform restrictions and shutdowns, ensuring your site operates entirely on your terms.
 
 ## Chevereto Cloud
 
